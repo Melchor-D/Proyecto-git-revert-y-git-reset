@@ -1,15 +1,18 @@
-def agregar_producto(inventario):
-    nombre = input("Nombre del producto: ")
-    precio = float(input("Precio: "))
-    cantidad = int(input("Cantidad: "))
+Inventario = ["Manzana", "Pera", "Platano"]
 
-    inventario.append({
-        "nombre": nombre,
-        "precio": precio,
-        "cantidad": cantidad
-    })
-    
-def listar_productos(inventario):
-    for producto in inventario:
-        print(producto["nombre"], producto["precio"], producto["cantidad"]  )
-        
+def provar_cosas():
+    print("--- Lista de Productos ---")
+        print("probando agregar frutas...")
+
+        Inventario.append("Fruta extra 1")
+        print("agregar una...")
+
+        Inventario.append("Fruta extra 2")
+        print("Agregar otra...")
+
+        Inventario.append("Fruta extra 3")
+        print("Agregar una mas...")
+
+
+print("Listra agora es:")
+print(Inventario)
